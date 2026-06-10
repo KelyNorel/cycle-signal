@@ -73,5 +73,14 @@ pip install -r requirements.txt
 - Model interpretability with SHAP values
 
 ## Key Findings
+- **Bimodal EDO distribution** explained by cycle length subpopulations: short/normal 
+  cycles (≤30 days) ovulate around day 13–16; long cycles (>30 days) around day 18–20. 
+  Cycle length is a strong predictor of ovulation timing.
+- **Cycle irregularity is rare** in this cohort: only 4/159 subjects show high 
+  cycle-to-cycle variability (std > 7 days), reflecting a relatively healthy population.
+- **Luteal phase is stable** across subjects (mean 13.3 days, std 2.2), consistent 
+  with clinical literature. Most variability in cycle length comes from the follicular phase.
+
+
 
 > Updated as analysis progresses.
