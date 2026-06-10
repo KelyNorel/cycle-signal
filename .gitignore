@@ -1,0 +1,22 @@
+# Environment
+venv/
+.env
+
+# pyenv
+.python-version
+
+# Data
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+**/.DS_Store
+
+# Misc
+go_venv.txt
+outputs/
